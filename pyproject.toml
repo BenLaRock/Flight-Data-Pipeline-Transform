@@ -1,0 +1,13 @@
+[project]
+name = "flight-data-pipeline-transform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "pandas>=3.0.3",
+    "pycountry>=26.2.16",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+]
